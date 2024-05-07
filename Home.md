@@ -33,7 +33,6 @@ Table 1: Sites registered
 
 <table>
     <tr>
-        <td>![Figure 1a: The sites](https://github.com/geraldOslo/EndodonticMeasurements/blob/main/figures/EndodonticTooth.svg)</td>
         <td><img src="/figures/EndodonticTooth.svg" alt="Figure 1a: The sites" width="500"/></td>
         <td><img src="/figures/EndodonticRoot.svg" alt="Figure 1b: Circles to place root canal diameter" width="350"/></td>
     </tr>
