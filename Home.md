@@ -30,6 +30,8 @@ Table 1: Sites registered
 | 14          | Lesion mesial                          |
 | 15          | Lesion distal                          |
 
+![Endodontic Root](https://raw.githubusercontent.com/geraldOslo/EndodonticMeasurements/main/figures/EndodonticRoot.svg)
+
 <table>
     <tr>
         <td><img src="/figures/EndodonticTooth.svg" alt="Figure 1a: The sites" width="500"/></td>
