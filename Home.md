@@ -67,7 +67,7 @@ Table 2: Quantities calculated
 The distance between the apex and the AGP carries a sign depending on if there is a surplus (positive sign) or a deficit (negative sign) of filling material (Figure 3). The sign is automatically set in the evaluation spreadsheet by comparing the y-coordinates of points 1 and 2 together with the position of the tooth (maxilla or mandible) given by the quadrant number.
 
 <table>
-    <tr><img src="/figures/EndodonticRoot_d.svg" alt="Figure 3" width="800"/></tr>
+    <tr><img src="https://raw.githubusercontent.com/geraldOslo/EndodonticMeasurements/main/figures/EndodonticRoot_d.svg" alt="Figure 3" width="800"/></tr>
     <tr>Figure 3: Deficit (a) and surplus (b) of filling material</tr>
 </table>
 
