@@ -30,7 +30,7 @@ Table 1: Sites registered
 | 14          | Lesion mesial                          |
 | 15          | Lesion distal                          |
 
-![Endodontic Root](https://raw.githubusercontent.com/geraldOslo/EndodonticMeasurements/main/figures/EndodonticRoot.svg)
+![Figure 1b: Circles to place root canal diameter](https://raw.githubusercontent.com/geraldOslo/EndodonticMeasurements/main/figures/EndodonticRoot.svg)
 
 <table>
     <tr>
